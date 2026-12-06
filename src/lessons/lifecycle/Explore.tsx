@@ -146,7 +146,7 @@ export function Explore() {
           <div className="overflow-x-auto rounded-2xl border border-white/10">
             <table className="w-full min-w-[360px] text-left text-[13px]">
               <caption className="sr-only">État de chaque processus</caption>
-              <thead className="text-[11px] uppercase tracking-widest text-white/40">
+              <thead className="text-[11px] text-white/40">
                 <tr><th className="p-3 font-medium">Processus</th><th className="font-medium">État</th><th className="font-medium">Tours de CPU</th><th className="pr-3 text-right font-medium">Attend</th></tr>
               </thead>
               <tbody>

@@ -29,8 +29,8 @@ export function ModeSwitch({ mode, pending, onChange }: { mode: Mode; pending: M
     </button>
   )
   return (
-    <div className="relative flex rounded-full border border-white/10 bg-white/[.05] p-1 backdrop-blur-xl" role="tablist" aria-label="Mode d’apprentissage">
-      <div ref={pill} className="absolute left-0 top-1 h-[calc(100%-8px)] rounded-full bg-white shadow-[0_6px_24px_-6px_rgba(139,123,255,.8)]" />
+    <div className="relative flex rounded-[14px] border border-white/10 bg-white/[.04] p-1" role="tablist" aria-label="Mode d’apprentissage">
+      <div ref={pill} className="absolute left-0 top-1 h-[calc(100%-8px)] rounded-[10px] bg-white" />
       {item('explain', 'Explication', BookOpen)}
       {item('explore', 'Exploration', FlaskConical)}
     </div>

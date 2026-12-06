@@ -292,7 +292,7 @@ function Preview({ node, isFolderContext, onOpen, loadingId }: { node: Node | nu
               <span className="chip"><FlaskConical size={12} /> Exploration</span>
             </div>
             <div className="mt-4 text-[12px] text-white/45">{visited.length}/{lesson.scenes} scènes vues</div>
-            <div className="mt-1.5 h-1.5 overflow-hidden rounded-full bg-white/10"><div className="h-full rounded-full bg-gradient-to-r from-[var(--accent)] to-[var(--mint)] transition-all" style={{ width: `${(visited.length / lesson.scenes) * 100}%` }} /></div>
+            <div className="mt-1.5 h-1.5 overflow-hidden rounded-full bg-white/10"><div className="h-full rounded-full bg-[var(--accent)] transition-all" style={{ width: `${(visited.length / lesson.scenes) * 100}%` }} /></div>
             <button onClick={onOpen} disabled={!!loadingId} aria-busy={loading} className="btn-primary mt-5 w-full justify-center">{loading ? <><Spinner delayed /> Ouverture…</> : <>{visited.length ? 'Reprendre la leçon' : 'Ouvrir la leçon'} <ArrowRight size={16} /></>}</button>
           </>
         ) : (

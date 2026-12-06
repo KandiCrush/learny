@@ -112,7 +112,7 @@ export function LessonView({ lesson, onOpenLibrary, onHome }: { lesson: Lesson; 
             </>
           )}
         </div>
-        <div className="absolute inset-x-0 bottom-0 h-px bg-white/[.06]"><div className="h-full bg-gradient-to-r from-[var(--accent)] to-[var(--mint)]" style={{ width: `${overall * 100}%` }} /></div>
+        <div className="absolute inset-x-0 bottom-0 h-px bg-white/[.06]"><div className="h-full bg-[var(--accent)]" style={{ width: `${overall * 100}%` }} /></div>
       </header>
 
       <main className="relative min-h-0 flex-1 px-4 pb-4 pt-3 sm:px-6">
@@ -145,7 +145,7 @@ export function LessonView({ lesson, onOpenLibrary, onHome }: { lesson: Lesson; 
                 <div className="h-[calc(100%-64px)] space-y-3 overflow-y-auto px-5 pb-6">
                   {scenes.map((s, i) => (
                     <button key={s.id} onClick={() => player.goTo(i, false)} className={`block w-full rounded-2xl border p-4 text-left transition ${i === index ? 'border-[var(--accent)]/60 bg-[var(--accent)]/10' : 'border-white/10 bg-white/[.03] hover:bg-white/[.06]'}`}>
-                      <div className="mb-1 text-[11px] uppercase tracking-widest text-white/45">{String(i + 1).padStart(2, '0')} · {s.title}</div>
+                      <div className="mb-1 text-[11px] text-white/45">{String(i + 1).padStart(2, '0')} · {s.title}</div>
                       <p className="text-[13.5px] leading-relaxed text-white/80">{s.narration}</p>
                       {s.audio && <div className="mt-2 text-[11px] text-[var(--mint)]">♪ audio</div>}
                     </button>
@@ -227,7 +227,7 @@ function Ring({ value }: { value: number }) {
       <svg width="46" height="46" viewBox="0 0 46 46">
         <circle cx="23" cy="23" r={r} fill="none" stroke="rgba(255,255,255,.1)" strokeWidth="4" />
         <circle cx="23" cy="23" r={r} fill="none" stroke="url(#rg)" strokeWidth="4" strokeLinecap="round" strokeDasharray={`${value * c} ${c}`} transform="rotate(-90 23 23)" />
-        <defs><linearGradient id="rg"><stop offset="0" stopColor="#8b7bff" /><stop offset="1" stopColor="#5eead4" /></linearGradient></defs>
+        <defs><linearGradient id="rg"><stop offset="0" stopColor="#8b7bff" /><stop offset="1" stopColor="#8b7bff" /></linearGradient></defs>
       </svg>
     </div>
   )

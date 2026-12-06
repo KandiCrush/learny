@@ -71,7 +71,7 @@ export function Explore() {
 
         <div className="overflow-x-auto rounded-2xl border border-white/10">
           <table className="w-full min-w-[460px] text-left text-[13px]">
-            <thead className="text-[11px] uppercase tracking-widest text-white/40">
+            <thead className="text-[11px] text-white/40">
               <tr><th className="p-3 font-medium">Processus</th><th className="font-medium">Durée</th><th className="font-medium">Avancement</th><th className="font-medium">Attente</th><th className="pr-3 text-right font-medium">État</th></tr>
             </thead>
             <tbody>
@@ -182,7 +182,7 @@ export function Explore() {
 function Metric({ label, value, decimals = 2, best }: { label: string; value: number; decimals?: number; best?: boolean }) {
   return (
     <div className="rounded-2xl border border-white/10 bg-white/[.035] px-3.5 py-3">
-      <div className="text-[11px] uppercase tracking-wider text-white/45">{label}</div>
+      <div className="text-[11px] text-white/45">{label}</div>
       <div className={`mt-1 font-mono text-2xl ${best ? 'text-[var(--mint)]' : 'text-white'}`}><AnimatedNumber value={value} decimals={decimals} /></div>
     </div>
   )

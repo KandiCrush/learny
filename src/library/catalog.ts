@@ -60,9 +60,12 @@ export const catalog: FolderNode = {
     {
       kind: 'folder', id: 'net', name: 'Réseaux', description: 'Comment les machines se parlent.', color: '#60a5fa', icon: 'network',
       children: [
-        lesson('tcp', 'TCP et la fiabilité', 'Accusés de réception, fenêtres, retransmissions.', '#60a5fa', 'network'),
-        lesson('dns', 'Résolution DNS', 'De « exemple.fr » à une adresse IP.', '#5eead4', 'network'),
-        lesson('routing', 'Routage', 'Choisir le chemin d’un paquet.', '#a78bfa', 'branch'),
+        lesson('net-basics', 'Les bases du réseau', 'Client et serveur, adresses, paquets, protocoles, couches, switch et routeur.', '#60a5fa', 'network', 'net-basics'),
+        lesson('net-lan', 'Relier 2 ou 3 ordinateurs', 'Câble, switch, adresses IP et ping : monter un petit réseau.', '#5eead4', 'network', 'net-lan'),
+        lesson('net-ip', 'Adresses IP et sous-réseaux', 'Le masque : qui est « chez le même voisin » ?', '#a78bfa', 'binary', 'net-ip'),
+        lesson('dns', 'Résolution DNS', 'De « exemple.fr » à une adresse IP : résolveur, racine, caches.', '#5eead4', 'network', 'dns'),
+        lesson('routing', 'Routage, passerelle et NAT', 'Comment toute la maison sort sur Internet avec une seule adresse.', '#a78bfa', 'branch', 'routing'),
+        lesson('tcp', 'TCP et UDP', 'Fiabilité contre rapidité : accusés, fenêtres, retransmissions.', '#60a5fa', 'network', 'tcp'),
       ],
     },
     {

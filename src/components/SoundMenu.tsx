@@ -36,7 +36,7 @@ export function SoundMenu() {
           <div className="mt-3 flex items-center justify-between">
             <span className="eyebrow">Effets sonores</span>
             <button role="switch" aria-checked={s.sfxOn} onClick={() => setAudioSettings({ sfxOn: !s.sfxOn })} className="relative h-6 w-11 rounded-full border border-white/15 transition-colors" style={{ background: s.sfxOn ? 'var(--accent)' : 'rgba(255,255,255,.08)' }} aria-label="Activer les effets sonores">
-              <span className="absolute top-0.5 h-[18px] w-[18px] rounded-full bg-white shadow transition-all" style={{ left: s.sfxOn ? 22 : 2 }} />
+              <span className="absolute top-0.5 h-[18px] w-[18px] rounded-full bg-white shadow transition-[left]" style={{ left: s.sfxOn ? 22 : 2 }} />
             </button>
           </div>
           <label className={`mt-1 block transition-opacity ${s.sfxOn ? '' : 'pointer-events-none opacity-40'}`}>

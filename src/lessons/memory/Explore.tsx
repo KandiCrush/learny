@@ -171,7 +171,7 @@ function Lab() {
             <div className="overflow-x-auto rounded-2xl border border-white/10">
               <table className="w-full min-w-[420px] text-left text-[13px]">
                 <caption className="sr-only">Zones de la mémoire</caption>
-                <thead className="text-[11px] uppercase tracking-widest text-white/40"><tr><th className="p-3 font-medium">Zone</th><th className="font-medium">Début</th><th className="font-medium">Fin</th><th className="font-medium">Taille</th><th className="pr-3 font-medium">Détail</th></tr></thead>
+                <thead className="text-[11px] text-white/40"><tr><th className="p-3 font-medium">Zone</th><th className="font-medium">Début</th><th className="font-medium">Fin</th><th className="font-medium">Taille</th><th className="pr-3 font-medium">Détail</th></tr></thead>
                 <tbody>
                   {mem.blocks.map((b) => (
                     <tr key={b.start} className="border-t border-white/[.07]">
@@ -295,7 +295,7 @@ function Lab() {
 function Stat({ label, value, sub, color }: { label: string; value: string; sub?: string; color?: string }) {
   return (
     <div className="rounded-2xl border border-white/10 bg-white/[.035] px-3 py-2.5">
-      <div className="text-[10.5px] uppercase tracking-wider text-white/45">{label}</div>
+      <div className="text-[10.5px] text-white/45">{label}</div>
       <div className="mt-0.5 font-mono text-[17px]" style={{ color: color ?? '#fff' }}>{value}</div>
       {sub && <div className="truncate text-[10.5px] text-white/40" title={sub}>{sub}</div>}
     </div>

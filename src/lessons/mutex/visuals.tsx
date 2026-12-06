@@ -220,7 +220,7 @@ const ROWS: { name: string; at: string; ok: boolean; wait: string; cpu: string; 
 export function CompareTable({ progress, at }: { progress: number; at: PhraseAt }) {
   return (
     <div className="flex h-full w-full flex-col justify-center gap-1.5" role="table" aria-label="Comparaison des mécanismes">
-      <div className="hidden grid-cols-[1.25fr_.6fr_1.3fr_.8fr_1.4fr] gap-3 px-4 text-[11px] uppercase tracking-widest text-white/40 md:grid" role="row">
+      <div className="hidden grid-cols-[1.25fr_.6fr_1.3fr_.8fr_1.4fr] gap-3 px-4 text-[11px] text-white/40 md:grid" role="row">
         <span>Approche</span><span>Résultat</span><span>Attente</span><span>CPU</span><span>Convient pour</span>
       </div>
       {ROWS.map((r) => {

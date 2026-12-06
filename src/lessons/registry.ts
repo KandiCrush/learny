@@ -14,6 +14,12 @@ const loaders: Record<string, () => Promise<Lesson>> = {
   lifecycle: () => import('./lifecycle').then((m) => m.lifecycleLesson),
   mutex: () => import('./mutex').then((m) => m.mutexLesson),
   memory: () => import('./memory').then((m) => m.memoryLesson),
+  'net-basics': () => import('./net-basics').then((m) => m.netBasicsLesson),
+  'net-lan': () => import('./net-lan').then((m) => m.netLanLesson),
+  'net-ip': () => import('./net-ip').then((m) => m.netIpLesson),
+  dns: () => import('./dns').then((m) => m.dnsLesson),
+  routing: () => import('./routing').then((m) => m.routingLesson),
+  tcp: () => import('./tcp').then((m) => m.tcpLesson),
 }
 
 /** Métadonnées légères, disponibles sans charger la leçon (bibliothèque, accueil) */
@@ -22,6 +28,12 @@ export const lessonMeta: Record<string, { scenes: number; minutes: number }> = {
   lifecycle: { scenes: 6, minutes: 3 },
   mutex: { scenes: 9, minutes: 5 },
   memory: { scenes: 7, minutes: 3 },
+  'net-basics': { scenes: 8, minutes: 3 },
+  'net-lan': { scenes: 8, minutes: 4 },
+  'net-ip': { scenes: 8, minutes: 4 },
+  dns: { scenes: 8, minutes: 4 },
+  routing: { scenes: 8, minutes: 4 },
+  tcp: { scenes: 8, minutes: 4 },
 }
 
 const cache = new Map<string, Lesson>()
